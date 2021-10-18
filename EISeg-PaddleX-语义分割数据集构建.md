@@ -1,5 +1,6 @@
-## 使用
-通过`tool`中的`eiseg2paddlex`，可以将使用EISeg标注好的数据快速转换为PaddleX的训练格式。通过以下方法：
+## EISeg
+### 使用
+在使用EISeg对网络爬取的图像标注完成后，通过`tool`中的`eiseg2paddlex`，可以将EISeg标注好的数据快速转换为PaddleX的训练格式。使用以下方法：
 ```
 python eiseg2paddlex.py -d save_folder_path -o image_folder_path [-l label_folder_path] [-s split_rate]
 ```
@@ -9,7 +10,7 @@ python eiseg2paddlex.py -d save_folder_path -o image_folder_path [-l label_folde
 - `label_folder_path`: 为标签的路径，非必填，若不填则为自动保存的位置（`image_folder_path/label`）
 - `split_rate`: 训练集和验证集划分的比例，非必填，若不填则为0.9
 
-## 效果
+### 效果
 ![](https://s3.bmp.ovh/imgs/2021/10/714c439a9c7fa49b.png)
 
 ## PaddleX
