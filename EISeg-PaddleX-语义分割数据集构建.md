@@ -12,7 +12,8 @@ python eiseg2paddlex.py -d save_folder_path -o image_folder_path [-l label_folde
 ## 效果
 ![](https://s3.bmp.ovh/imgs/2021/10/714c439a9c7fa49b.png)
 
-## 训练（PaddleX）
+## PaddleX
+### 训练
 ```
 ! pip -q install paddlex
 # ! mkdir -p MyDataset
@@ -57,7 +58,8 @@ model.train(
     save_dir='output/bisenet')
 ```
 
-## 预测
+### 预测
+*标注随意未调整，训练时间短，效果看起来不太好，主要是为验证转换后的格式paddlex可以直接使用。*
 ```
 import matplotlib.pyplot as plt
 %matplotlib inline
