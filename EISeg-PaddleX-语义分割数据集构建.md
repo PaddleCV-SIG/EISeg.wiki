@@ -15,8 +15,8 @@ python eiseg2paddlex.py -d save_folder_path -o image_folder_path [-l label_folde
 ## 训练（PaddleX）
 ```
 ! pip -q install paddlex
-# ! mkdir -p dataset
-# ! unzip -oq work/pdx_datas.zip -d dataset
+# ! mkdir -p MyDataset
+# ! unzip -oq work/pdx_datas.zip -d MyDataset
 
 import paddlex as pdx
 from paddlex import transforms as T
