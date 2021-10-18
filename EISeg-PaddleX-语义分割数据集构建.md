@@ -15,7 +15,7 @@ python eiseg2paddlex.py -d save_folder_path -o image_folder_path [-l label_folde
 
 ## PaddleX
 ### 训练
-```
+``` python
 ! pip -q install paddlex
 # ! mkdir -p MyDataset
 # ! unzip -oq work/pdx_datas.zip -d MyDataset
@@ -61,7 +61,7 @@ model.train(
 
 ### 预测
 *标注随意未调整，训练时间短，效果看起来不太好，主要是为验证转换后的格式paddlex可以直接使用。*
-```
+``` python
 import matplotlib.pyplot as plt
 %matplotlib inline
 
